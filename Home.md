@@ -11,4 +11,4 @@ Core topics
 Algorithms
 - Implementation, Searching, Sorting, Greedy, and Dynamic Programming)
 
-The questions from this project where taken from various places including HackerRank, LeetCode, CodeWars, Programming Interviews Exposed, Cracking The Coding Interview, Introduction to Algorithms and others.
+The questions from this project where taken from various places including HackerRank, LeetCode, CodeWars, CareerCup, Pramp, Programming Interviews Exposed, Cracking The Coding Interview, Introduction to Algorithms and others.
